@@ -1,2 +1,45 @@
-# Assignment-_1
-Assignment  1 for introduction to programming class
+# Assignment-_
+# Assignment 1 for introduction to programming class
+
+# Hi there 👋, I'm Orpha nyanchama 
+
+##🌟 About Me
+
+.🎓 undergraduate student in **Environmental planning and management**
+
+💻 Currently learning **Programming** as a short course to expand my technical skills 
+
+🌍 passionate about **Sustainability,Urban planning,and using technology to solve environmental challenges**
+
+##📚  what I'm I learning
+Basics of **Python,Git,and Github**
+
+Exploring how programming can support **Environmental analysis and management**
+interested in applying **Data-driven solutions** to real-world  problems 
+##🛠️ Skills and Tools 
+ .**Environmental planning and management Skills**
+
+ 🌱 sustainable development principles 
+
+ 🏙️ Urban and regional planning 
+
+🗺️ GIS and Remote sensing 
+
+📊 Environmental impact assessment 
+
+**programming skills (Beginner);**
+
+🐍 python basics
+
+🔧Git and Github version control
+
+💻 Vs Code
+
+ ##📞How to reach me
+- [email:nyanchama680@gmail.com](Mail to: nyanchama680@gmail.com)
+
+- [Email:oprahnyah1@gmail.com](Mail to: oprahnyah1@gmail.com)
+
+- ✨**This github profile is where I bring together my background in environmental management with my growing programming skills**
+
+ 
