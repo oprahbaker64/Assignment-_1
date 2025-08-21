@@ -35,9 +35,7 @@ interested in applying **Data-driven solutions** to real-world  problems
 💻 Vs Code
 
  ##📞How to reach me
-- [email:nyanchama680@gmail.com](Mail to: nyanchama680@gmail.com)
-
-- [Email:oprahnyah1@gmail.com](Mail to: oprahnyah1@gmail.com)
+- [email:nyanchama680@gmail.com]
 
 - ✨**This github profile is where I bring together my background in environmental management with my growing programming skills**
 
