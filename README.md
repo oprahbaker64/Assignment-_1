@@ -1,5 +1,4 @@
-# Assignment-_
-# Assignment 1 for introduction to programming class
+
 
 # Hi there 👋, I'm Orpha nyanchama 
 
